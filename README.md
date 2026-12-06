@@ -1,6 +1,8 @@
 # MG-24 Nutraceuticals Website
 
-Static HTML site hosted on Cloudflare Pages.
+Static site hosted on Cloudflare Pages. The files here are the BUILT output of the Astro project (source: MG24_GoLive_source.zip in the mg24\go-live folder). To change the site, edit the source, run `npm install && npm run build`, and copy the contents of `dist/` here.
+
+Enquiry forms deliver to info@mg24nutra.com via FormSubmit (one-time activation click needed on first submission).
 
 - **Live site:** https://mg24nutraceuticals.com
 - **Pages project:** https://dash.cloudflare.com/?to=/:account/pages/view/mg24nutraceuticals
@@ -11,8 +13,8 @@ Static HTML site hosted on Cloudflare Pages.
 Cloudflare Pages auto-deploys on every push to the `main` branch. To update the site:
 
 ```bash
-# edit index.html, then:
-git add index.html
+# replace the files with a fresh dist/ build, then:
+git add -A
 git commit -m "describe your change"
 git push
 ```
